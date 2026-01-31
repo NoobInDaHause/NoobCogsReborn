@@ -1,2 +1,2 @@
-# NoobCogsReborn
-Reborn of my old repo NoobCogs.
+# NoobCogs Definitive Edition
+Definitive Edition of my old repo NoobCogs.
